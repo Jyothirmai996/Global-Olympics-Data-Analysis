@@ -45,3 +45,5 @@ This project is an interactive Power BI dashboard analyzing Olympics data across
 ## 🙋‍♀️ Author
 
 Jyothirmai (BTech AIML)
+
+Updated project documentation
